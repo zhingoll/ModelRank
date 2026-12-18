@@ -2,6 +2,8 @@
 
 Replication materials for *Beyond Download and Derivative Counts: Identifying Technical Starting Points for Artifact Reuse in AI Software Ecosystems*.
 
+Paper: *ACM Transactions on Software Engineering and Methodology (TOSEM)*. DOI: [10.1145/3873126](https://doi.org/10.1145/3873126).
+
 The data cover a 20-month Hugging Face panel from July 2024 to February 2026. The final cumulative analytical graph contains 721,364 models and 705,948 retained derivation edges.
 
 ModelRank measures reuse influence through current first-observed derivation events, a platform popularity signal, and child-to-parent propagation. Comparators include Multi-Signal Temporal PageRank (MTPR), PageRank variants, derivative counts, Downloads, and Likes.
